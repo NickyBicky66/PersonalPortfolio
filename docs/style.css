@@ -11,8 +11,8 @@ body {
 }
 
 header {
-    background: #0056b3;
-    color: #000000; /* Black text for maximum visibility */
+    background: #000000;
+    color: #420c0c; /* Black text for maximum visibility */
     padding: 20px;
     text-align: center;
     font-size: 1.8em;
@@ -22,7 +22,7 @@ header {
 nav {
     display: flex;
     justify-content: center;
-    background: #333;
+    background: #DC0000;
     padding: 10px 0;
 }
 
@@ -48,7 +48,12 @@ nav a:hover {
     border-radius: 8px;
 }
 
-h1, h2, h3 {
+h1 {
+    color: #ffd200;
+    margin-bottom: 15px;
+}
+
+h2, h3 {
     color: #000000;
     margin-bottom: 15px;
 }
